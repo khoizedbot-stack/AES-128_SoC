@@ -1,0 +1,31 @@
+{
+   "ActiveEmotionalView":"Default View",
+   "Default View_ScaleFactor":"1.34174",
+   "Default View_TopLeft":"783,-329",
+   "ExpandedHierarchyInLayout":"",
+   "guistr":"# # String gsaved with Nlview 7.8.0 2024-04-26 e1825d835c VDI=44 GEI=38 GUI=JA:21.0 threadsafe
+#  -string -flagsOSRD
+preplace port DDR -pg 1 -lvl 6 -x 1690 -y -140 -defaultsOSRD
+preplace port FIXED_IO -pg 1 -lvl 6 -x 1690 -y -120 -defaultsOSRD
+preplace inst processing_system7_0 -pg 1 -lvl 2 -x 530 -y -100 -defaultsOSRD
+preplace inst aes128_axi_top_0 -pg 1 -lvl 1 -x 180 -y -230 -defaultsOSRD
+preplace inst axi_smc -pg 1 -lvl 4 -x 1280 -y -40 -defaultsOSRD
+preplace inst rst_ps7_0_50M -pg 1 -lvl 3 -x 930 -y -320 -defaultsOSRD
+preplace inst system_ila_0 -pg 1 -lvl 5 -x 1570 -y -240 -defaultsOSRD
+preplace netloc processing_system7_0_FCLK_CLK0 1 0 5 40 -110 330 0 750 -150 1140J -260 N
+preplace netloc processing_system7_0_FCLK_RESET0_N 1 2 1 730 -340n
+preplace netloc rst_ps7_0_50M_peripheral_aresetn 1 0 5 50 -140 330J -200 NJ -200 1100 -230 1470
+preplace netloc aes128_axi_top_0_irq_done 1 1 4 320 -210 N -210 1110 -240 N
+preplace netloc processing_system7_0_DDR 1 2 4 NJ -140 N -140 N -140 N
+preplace netloc processing_system7_0_FIXED_IO 1 2 4 NJ -120 N -120 N -120 N
+preplace netloc processing_system7_0_M_AXI_GP0 1 2 2 740 -60 NJ
+preplace netloc axi_smc_M00_AXI 1 0 5 60 -150 300J -220 NJ -220 NJ -220 1420
+levelinfo -pg 1 0 180 530 930 1280 1570 1690
+pagesize -pg 1 -db -bbox -sgen 0 -420 1810 200
+"
+}
+{
+   "da_axi4_cnt":"1",
+   "da_clkrst_cnt":"1",
+   "da_ps7_cnt":"1"
+}

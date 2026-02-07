@@ -1,0 +1,10 @@
+create libxil.a
+addlib E:/RTL/xtermhome/AES-128/AES-128_SoC/aes/zynq_fsbl/zynq_fsbl_bsp/libsrc/build_configs/gen_bsp/libsrc/xadcps/src/libxadcps.a
+addlib E:/RTL/xtermhome/AES-128/AES-128_SoC/aes/zynq_fsbl/zynq_fsbl_bsp/libsrc/build_configs/gen_bsp/libsrc/scuwdt/src/libscuwdt.a
+addlib E:/RTL/xtermhome/AES-128/AES-128_SoC/aes/zynq_fsbl/zynq_fsbl_bsp/libsrc/build_configs/gen_bsp/libsrc/scutimer/src/libscutimer.a
+addlib E:/RTL/xtermhome/AES-128/AES-128_SoC/aes/zynq_fsbl/zynq_fsbl_bsp/libsrc/build_configs/gen_bsp/libsrc/scugic/src/libscugic.a
+addlib E:/RTL/xtermhome/AES-128/AES-128_SoC/aes/zynq_fsbl/zynq_fsbl_bsp/libsrc/build_configs/gen_bsp/libsrc/dmaps/src/libdmaps.a
+addlib E:/RTL/xtermhome/AES-128/AES-128_SoC/aes/zynq_fsbl/zynq_fsbl_bsp/libsrc/build_configs/gen_bsp/libsrc/devcfg/src/libdevcfg.a
+addlib E:/RTL/xtermhome/AES-128/AES-128_SoC/aes/zynq_fsbl/zynq_fsbl_bsp/libsrc/build_configs/gen_bsp/libsrc/coresightps_dcc/src/libcoresightps_dcc.a
+save
+end

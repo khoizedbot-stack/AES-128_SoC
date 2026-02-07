@@ -1,0 +1,7 @@
+[
+{
+  "directory": "E:/RTL/xtermhome/AES-128/AES-128_SoC/aes_128/build",
+  "command": "E:\\Vivado\\2025.2\\Vitis\\gnu\\aarch32\\nt\\gcc-arm-none-eabi\\bin\\arm-none-eabi-gcc.exe -IE:/RTL/xtermhome/AES-128/AES-128_SoC/aes_128/src -isystem E:/RTL/xtermhome/AES-128/AES-128_SoC/aes/export/aes/sw/standalone_ps7_cortexa9_0/include -isystem E:/Vivado/2025.2/gnu/aarch32/nt/gcc-arm-none-eabi/x86_64-oesdk-mingw32/usr/lib/arm-xilinx-eabi/gcc/arm-xilinx-eabi/13.3.0/include -isystem E:/Vivado/2025.2/gnu/aarch32/nt/gcc-arm-none-eabi/x86_64-oesdk-mingw32/usr/lib/arm-xilinx-eabi/gcc/arm-xilinx-eabi/13.3.0/include-fixed -isystem E:/Vivado/2025.2/Vitis/gnu/aarch32/nt/gcc-arm-none-eabi/aarch32-xilinx-eabi/usr/include  -DSDT -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard  -MMD -MP -specs=E:/RTL/xtermhome/AES-128/AES-128_SoC/aes/export/aes/sw/standalone_ps7_cortexa9_0/Xilinx.spec -IE:/RTL/xtermhome/AES-128/AES-128_SoC/aes/export/aes/sw/standalone_ps7_cortexa9_0/include -Wall -Wextra      -O0  -g3     -U__clang__ -o CMakeFiles\\aes_128.elf.dir\\main.c.obj -c E:\\RTL\\xtermhome\\AES-128\\AES-128_SoC\\aes_128\\src\\main.c",
+  "file": "E:\\RTL\\xtermhome\\AES-128\\AES-128_SoC\\aes_128\\src\\main.c"
+}
+]

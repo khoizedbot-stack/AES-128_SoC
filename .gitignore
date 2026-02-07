@@ -1,0 +1,13 @@
+# Vivado junk
+*.log
+*.jou
+*.cache/
+*.hw/
+*.runs/
+*.gen/
+*.str
+.Xil/
+
+# Vitis junk
+_ide/
+.rigel_lopper/
